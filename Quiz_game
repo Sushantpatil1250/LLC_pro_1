@@ -9,7 +9,7 @@ questions = [
         "question": "What is the output of print(2 + 3) in Python?",
         "options": ["5", "23", "Error", "None"],
         "answer": "5",
-        "difficulty": "easy"
+        "difficulty": "Easy"
     },
     {
         "question": "Which keyword is used to define a function in Python?",
